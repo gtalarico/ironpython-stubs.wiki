@@ -46,6 +46,6 @@ If you have other libraries you would like to add like [rpw](), you add multiple
 
 [![atom-demo](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/atom/atom-demo.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/atom/atom-demo.gif)
 
-[![atom-settings](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/atom/atom-settings.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/atom/atom-settings.png)
+[![atom-settings](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/atom/atom-settings.png)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/atom/atom-settings.png)
 
 [![atom-settings2](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/atom/atom-settings2.png)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/atom/atom-settings.png)
