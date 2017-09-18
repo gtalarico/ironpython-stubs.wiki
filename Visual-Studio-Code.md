@@ -1,4 +1,4 @@
-## Visual Studio Code Setup
+# Visual Studio Code Setup
 
 1. Install the [Python Package](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)
 2. Follow the instruction on [the repository](https://github.com/DonJayamanne/pythonVSCode) to set the autocomplete `extraPaths`
@@ -14,6 +14,8 @@ The `pythonPath` is not required, but you do need to make sure you have a versio
 Please refer to the Package's Docs for additional info con the setup:
 https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense 
 
-# Video
-![Video](https://www.useloom.com/share/72588e78e6cc4d65a8a294b84ed2dee1)
-![vscode](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/vscode.gif)
+[Video Walkthrough](![Video](https://www.useloom.com/share/72588e78e6cc4d65a8a294b84ed2dee1))
+
+# Images
+
+[![vscode](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/vscode.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/vscode.gif)
