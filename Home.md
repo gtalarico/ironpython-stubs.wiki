@@ -8,16 +8,16 @@ Download the stubs by cloning the repository, or downloading them [here](https:/
 
 ------------------------------------------------------
 
-#### Examples
+# Examples
 
-clr
+### clr
 
 ![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-clr.gif)
 
-autodesk
+### Autodesk
 
 ![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-autodesk.gif)
 
-rhino
+### Rhino
 
 ![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-rhino.gif)
