@@ -3,7 +3,7 @@
 1. Make sure the Jedi Package is installed.
 2. Make sure autocompletion is working for your default python packages:
 
-[![sublime-native](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-native.gif)](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-native.gif)
+[![sublime-native](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-native.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/sublime/sublime-native.gif)
 
 3. Configure Sublime Jedi's settings
 
@@ -24,8 +24,9 @@ This will tells the autocomplete engine where to "crawl" to find the stub files.
 
 ### Images
 
-![sublime-demo](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-demo.gif)
-![sublime-settings-menu](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-settings.png)
-![sublime-settings-menu](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-jedi-settings.png)
+[![sublime-demo](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-demo.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/sublime/sublime-demo.gif)
+[![sublime-settings-menu](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-settings.png)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/sublime/sublime-settings.png)
+[![sublime-settings-menu](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-jedi-settings.png)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/sublime/sublime-jedi-settings.png)
+
 
 
