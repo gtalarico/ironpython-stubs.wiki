@@ -1,4 +1,4 @@
-Atom Setup
+# Atom Setup
 
 1. If you haven't yet, install Atom + [autocomplete-python](https://atom.io/packages/autocomplete-python)
    (When asked if you want to use Kite or Local Engine, pick local engine)
@@ -9,11 +9,7 @@ Atom Setup
    Autocomplete Working for Native Libraries.
    ![autocomplete-builtinlibs](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-builtinlibs.gif)
 
-#### Get this Repository
-
-1. Clone this repository using git _or_ download it from [here](https://github.com/gtalarico/ironpython-stubs/archive/master.zip) and unzip it.
-
-#### Configure the autocomplete engine
+### Configure the autocomplete engine
 
 1. Go to your Atom Settings > Packages > autocomplete-python
 2. In the package's settings page, we will need to configure the following settings:
@@ -48,5 +44,7 @@ If you have other libraries you would like to add like [rpw](), you add multiple
 
 # Images
 
-[Atom](https://atom.io/) +
-[autocomplete-python](https://atom.io/packages/autocomplete-python) package.
+[![Atom](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/atom/atom-demo.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/atom/atom-demo.gif)
+
+![atom-demo](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/atom/atom-settings.png)
+![atom-settings](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/atom/atom-settings2.png)
