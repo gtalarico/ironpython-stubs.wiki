@@ -18,4 +18,5 @@ https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense
 
 # Images
 
-[![vscode](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/vscode.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/docs/vscode.gif)
+
+[![vscode](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/vscode/vscode-demo.gif)](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/dev/main/vscode/vscode-demo.gif)
