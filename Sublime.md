@@ -3,7 +3,7 @@
 1. Make sure the Jedi Package is installed.
 2. Make sure autocompletion is working for your default python packages:
 
-![sublime-native](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-native.gif)
+[![sublime-native](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-native.gif)](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-native.gif)
 
 3. Configure Sublime Jedi's settings
 
