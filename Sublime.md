@@ -3,17 +3,11 @@
 1. Make sure the Jedi Package is installed.
 2. Make sure autocompletion is working for your default python packages:
 
-![sublime-native](sublime)
-
+![sublime-native](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-native.gif)
 
 3. Configure Sublime Jedi's settings
 
-This tells the autocomplete engine where to "crawl" to find the stub files.
-
-If you have other libraries you would like to add like [rpw](revitpythonwrapper.readthedocs.io/en/latest/),
-you cab add multiple paths using a semicolon.
-`C:\Path\To\ironpython-stubs\stubs.min` `;` `C:\Path\To\revitpythonwrapper.lib`
-
+This will tells the autocomplete engine where to "crawl" to find the stub files. Your settings should look something like this:
 ```
 {
     "python_package_paths": ["C:\\Path\\To\\ironpython-stubs\\stubs.min"],
@@ -30,5 +24,8 @@ you cab add multiple paths using a semicolon.
 
 ### Images
 
-![sublime-demo](sublime)
-![sublime-settings](sublime)
+![sublime-demo](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-demo.gif)
+![sublime-settings-menu](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-settings.png)
+![sublime-settings-menu](https://github.com/gtalarico/ironpython-stubs/blob/dev/main/docs/sublime/sublime-jedi-settings.png)
+
+
