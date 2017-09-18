@@ -11,6 +11,6 @@ This repository contains the code to create these stubs, and also stores an
 a version of them that can be used by autocomplete-python.
 
 ## Setup your Editor
-[Atom](https://github.com/gtalarico/ironpython-stubs/wiki/Home/Atom)
-[Sublime](https://github.com/gtalarico/ironpython-stubs/wiki/Home/Sublime)
-[Visual Studio Code](https://github.com/gtalarico/ironpython-stubs/wiki/Visual-Studio-Code)
+* [Atom](https://github.com/gtalarico/ironpython-stubs/wiki/Atom)
+* [Sublime](https://github.com/gtalarico/ironpython-stubs/wiki/Sublime)
+* [Visual Studio Code](https://github.com/gtalarico/ironpython-stubs/wiki/Visual-Studio-Code)
