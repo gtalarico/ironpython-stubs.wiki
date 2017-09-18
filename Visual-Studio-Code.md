@@ -14,7 +14,7 @@ Please refer to the Package's Docs for additional info con the setup:
 https://github.com/DonJayamanne/pythonVSCode
 https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense 
 
-[Video Walkthrough](![Video](https://www.useloom.com/share/72588e78e6cc4d65a8a294b84ed2dee1))
+[Video Walkthrough](https://www.useloom.com/share/72588e78e6cc4d65a8a294b84ed2dee1)
 
 # Images
 
