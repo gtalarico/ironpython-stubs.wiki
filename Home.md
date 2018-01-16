@@ -12,12 +12,12 @@ Download the stubs by cloning the repository, or downloading them [here](https:/
 
 ### clr
 
-![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-clr.gif)
+![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/autocomplete-clr.gif)
 
 ### Autodesk
 
-![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-autodesk.gif)
+![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/autocomplete-autodesk.gif)
 
 ### Rhino
 
-![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-rhino.gif)
+![autocomplete-clr](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/autocomplete-rhino.gif)
