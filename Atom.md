@@ -7,7 +7,8 @@
    for the native Python libraries. If it's not I recommend you start with a fresh install of atom and go back to step #1.
 
    Autocomplete Working for Native Libraries.
-   ![autocomplete-builtinlibs](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/gifs/autocomplete-builtinlibs.gif)
+
+   ![autocomplete-builtinlibs](https://github.com/gtalarico/ironpython-stubs/blob/master/docs/builtins.gif)
 
 ### Configure the autocomplete engine
 
