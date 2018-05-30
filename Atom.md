@@ -38,10 +38,10 @@ The system version is displayed when you launch python:
 
 * Extra Paths for Packages
 This is the most important setting. This tells the autocomplete engine where to "crawl" to find the stub files.
-`C:\Path\To\ironpython-stubs\stubs.min`
+`C:\Path\To\ironpython-stubs\release\stubs.min`
 
 If you have other libraries you would like to add like [rpw](), you add multiple paths using a semicolon.
-`C:\Path\To\ironpython-stubs\stubs.min` `;` `C:\Path\To\revitpythonwrapper.lib`
+`C:\Path\To\ironpython-stubs\release\stubs.min` `;` `C:\Path\To\revitpythonwrapper.lib`
 
 # Images
 
