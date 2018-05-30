@@ -5,7 +5,7 @@
 
 ```
 "python.pythonPath": "C:\\Program Files\\Python27\\python.exe",
-"python.autoComplete.extraPaths": ["C:\\Path\\To\\ironpython-stubs\\stubs.min"],
+"python.autoComplete.extraPaths": ["C:\\Path\\To\\ironpython-stubs\\release\\stubs.min"],
 ```
 The `extraPaths` should point to the `stubs.min` folder.
 The `pythonPath` is not required, but you do need to make sure you have a version of python installed on your system.
