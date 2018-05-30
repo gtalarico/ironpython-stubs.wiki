@@ -10,7 +10,7 @@
 This will tells the autocomplete engine where to "crawl" to find the stub files. Your settings should look something like this:
 ```
 {
-    "python_package_paths": ["C:\\Path\\To\\ironpython-stubs\\stubs.min"],
+    "python_package_paths": ["C:\\Path\\To\\ironpython-stubs\\release\\stubs.min"],
     "sublime_completions_visibility": "default",
     "auto_complete_function_params": "required",
     "logging_level": "warn",
