@@ -1,6 +1,6 @@
 ## A Note on Performance
 
-Most editors count the static analysis library [Jedi](https://jedi.readthedocs.io/en/latest/)
+Most editors use the static analysis library [Jedi](https://jedi.readthedocs.io/en/latest/)
 to analyze your code and the libraries you are using and provide the necessary data for code completion.
 The work Jedi's does can be quite _expensive_ and it requires large amounts RAM and CPU power to parse through some of the stubs
 
