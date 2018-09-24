@@ -19,7 +19,7 @@ you should proceed to configure it to use these stubs:
 
 There are some limitations to the autocomplete options provided by these stubs, so don't assume they are 100% correct:
 
-* Stubs here match the DLLS included in this repo and might not reflect a later release. You can generate your own stubs for a different of a given dell as needed
+* Stubs here match the DLLS included in this repo and might not reflect a later release. You can generate your own stubs for a different version of a given DLL as needed.
 
 * Wildcard imports are not supported (`from x import *`). You should not be using them anyway.
 
