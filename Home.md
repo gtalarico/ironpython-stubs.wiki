@@ -21,7 +21,7 @@ There are some limitations to the autocomplete options provided by these stubs, 
 
 * Stubs here match the DLLS included in this repo and might not reflect a later release. You can generate your own stubs for a different version of a given DLL as needed.
 
-* Wildcard imports are not supported (`from x import *`). You should not be using them anyway.
+* Wildcard imports are not supported (`from x import *`). [You shouldn't be using them anyway 😈 ](https://www.python.org/dev/peps/pep-0008/?#imports).
 
 * Method overrides work differently in Python, so function signature might be incomplete (eg. a C# method might take `func(str)`, or `func(str, int)` but since works differently in python, will will get something like `func(args)` or similar.
 
