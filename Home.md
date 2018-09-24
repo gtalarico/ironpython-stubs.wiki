@@ -23,8 +23,9 @@ There are some limitations to the autocomplete options provided by these stubs, 
 
 * Wildcard imports are not supported (`from x import *`). [You shouldn't be using them anyway 😈 ](https://www.python.org/dev/peps/pep-0008/?#imports).
 
-* Method overrides work differently in Python, so function signature might be incomplete (eg. a C# method might take `func(str)`, or `func(str, int)` but since works differently in python, will will get something like `func(args)` or similar.
+* Method overloads work differently in Python, so some function signatures might be incomplete (eg. a C# method might take `func(str)`, OR `func(str, int)` OR `func(str, bool)`. Since overloads work differently in python, Autocomplete options will be something like `func(args)` or similar.
 
+* Given the limitations listed above, these stubs should be used primarily for speed, but not as a replacement for documentation.
 
 ------------------------------------------------------
 
