@@ -6,7 +6,10 @@ Download the stubs by cloning the repository, or downloading them [here](https:/
 Before starting this process, you should make sure your editor has standard python autocompletion working. 
 For example. `list(1).` should show "append, clear, etc". If that does not work you need to troubleshoot your editor setup and the corresponding python autocomplete plugin. 
 
-Only once you have regular python autocomplete working you should proceed to configure it to use these stubs.
+![Autocomplete](https://raw.githubusercontent.com/gtalarico/ironpython-stubs/master/docs/cpython-ac.png)
+
+Only after you have regular python autocomplete working with your editor, 
+you should proceed to configure it to use these stubs:
 
 * [Atom](https://github.com/gtalarico/ironpython-stubs/wiki/Atom)
 * [Sublime](https://github.com/gtalarico/ironpython-stubs/wiki/Sublime)
