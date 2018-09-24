@@ -2,9 +2,26 @@
 Download the stubs by cloning the repository, or downloading them [here](https://github.com/gtalarico/ironpython-stubs/archive/master.zip)
 
 # Step 2 - Setup your Editor
+
+Before starting this process, you should make sure your editor has standard python autocompletion working. 
+For example. `list(1).` should show "append, clear, etc". If that does not work you need to troubleshoot your editor setup and the corresponding python autocomplete plugin. 
+
+Only once you have regular python autocomplete working you should proceed to configure it to use these stubs.
+
 * [Atom](https://github.com/gtalarico/ironpython-stubs/wiki/Atom)
 * [Sublime](https://github.com/gtalarico/ironpython-stubs/wiki/Sublime)
 * [Visual Studio Code](https://github.com/gtalarico/ironpython-stubs/wiki/Visual-Studio-Code)
+
+# Limitations
+
+There are some limitations to the autocomplete options provided by these stubs, so don't assume they are 100% correct:
+
+* Stubs here match the DLLS included in this repo and might not reflect a later release. You can generate your own stubs for a different of a given dell as needed
+
+* Wildcard imports are not supported (`from x import *`). You should not be using them anyway.
+
+* Method overrides work differently in Python, so function signature might be incomplete (eg. a C# method might take `func(str)`, or `func(str, int)` but since works differently in python, will will get something like `func(args)` or similar.
+
 
 ------------------------------------------------------
 
