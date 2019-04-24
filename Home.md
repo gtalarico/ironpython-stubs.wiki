@@ -11,9 +11,10 @@ For example. `list(1).` should show "append, clear, etc". If that does not work 
 Only after you have regular python autocomplete working with your editor, 
 you should proceed to configure it to use these stubs:
 
-* [Atom](https://github.com/gtalarico/ironpython-stubs/wiki/Atom)
-* [Sublime](https://github.com/gtalarico/ironpython-stubs/wiki/Sublime)
-* [Visual Studio Code](https://github.com/gtalarico/ironpython-stubs/wiki/Visual-Studio-Code)
+* [Atom](Atom)
+* [Sublime](Sublime)
+* [Vim](Vim)
+* [Visual Studio Code](Visual-Studio-Code)
 
 # Limitations
 
