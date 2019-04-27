@@ -12,7 +12,7 @@ You need a VIM version that has been with Python 2.7 or later (+python or +pytho
 
 ## Configuration
 
-Step 1 and 2 will set this for your whole environment, if you want to set this up in a separate [virtualenv](https://virtualenv.pypa.io/) see section [Setting up ironpython-stubs in a virtualenv](##Setting-up-ironpython-stubs-in-a-virtualenv).
+Step 1 and 2 will set this for your whole environment, if you want to set this up in a separate [virtualenv](https://virtualenv.pypa.io/) see section [Setting up ironpython-stubs in a virtualenv](#Setting-up-ironpython-stubs-in-a-virtualenv).
 
 1. Append the path to the stubs to the `PYTHONPATH` variable in your shell profile (e.g. `.bash_profile/.bashrc/.zshrc`) using the command `export PYTHONPATH=${PYTHONPATH}:/path/to/iron-python-stubs/release/stubs.min`
 2. Put `let g:jedi-vim#force_py_version = '2'` in your `.vimrc` if you have Python 3 in your environment.
