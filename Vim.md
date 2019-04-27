@@ -29,6 +29,6 @@ Some additional context for these instructions can be found in this blog post: [
 
 ## Setting up ironpython-stubs in a virtualenv
 
-1. Create a new virtualenv with the command `virtualenv -p python2 my_ironpy_scripts`. Replace python2 with the path to your Python 2 executable if python2 doesn't work.
-2. Create a file called `.pth` in `my_ironpy_scripts/lib/python2.X/site-packages/` containing the absolute or relative path to the ironpython-stubs. E.g. `/path/to/ironpython-stubs/release/stubs.min`
-3. `source bin/activate` and start editing, jedi-vim will use your virtualenv with the added path to the stubs.
+1. Create a new virtualenv with the command `virtualenv -p python2 .venv` in your project directory. Replace python2 with the path to your Python 2 executable if python2 doesn't work.
+2. Create a file called `.pth` in `.venv/lib/python2.X/site-packages/` containing the absolute or relative path to the ironpython-stubs. E.g. `/path/to/ironpython-stubs/release/stubs.min`
+3. `source .venv/bin/activate` and start editing, jedi-vim will use your virtualenv with the added path to the stubs.
